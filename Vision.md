@@ -9,8 +9,7 @@ Gesundheit und die unserer Liebsten möglichst lange zu wahren.
 💯 **How?** _Wie erreichen wir das? Wie unterscheiden wir uns von allen anderen? Was_
 _sind unsere Stärken, unsere Werte?_
 
-Marktführende Technik und heftige Vernetzung. Wir sind der erste Krankenversicherer,
-der sich wirklich um die Gesundheit und die Zukunft unserer Kunden kümmert.
+Marktführende Technik und heftige Vernetzung.
 
 💯 **What?** _Und was sind unsere Produkte oder Dienstleistungen?_
 
