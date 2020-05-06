@@ -1,1 +1,0 @@
-![](https://i.ibb.co/qjwrXz6/Att-FD6-E-tmp.png)
