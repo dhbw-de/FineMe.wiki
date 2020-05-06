@@ -1,4 +1,4 @@
-## Persona
+## Personas
 
 
 Bild, Name               | Demographische Daten                                   |   Psychographische Daten   | Bedürfnisse/Ziele
